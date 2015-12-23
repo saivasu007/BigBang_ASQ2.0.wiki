@@ -12,4 +12,4 @@ For information about the Quality Council of Indiana, visit: http://www.qualityc
 
 For information about Linda Westfall, visit: http://www.westfallteam.com
 
-![Upgrade Team](https://github.com/thungasr/BigBang_ASQ2.0/tree/master/asq_app/views/img/team.jpg)
+![Not Found](https://github.com/thungasr/BigBang_ASQ2.0/tree/master/asq_app/views/img/team.jpg)
