@@ -11,5 +11,3 @@ For information about ASQ, visit: http://asq.org/index.aspx
 For information about the Quality Council of Indiana, visit: http://www.qualitycouncil.com
 
 For information about Linda Westfall, visit: http://www.westfallteam.com
-
-![Not Found](https://github.com/thungasr/BigBang_ASQ2.0/tree/master/asq_app/views/img/team.jpg)
